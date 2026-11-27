@@ -2,6 +2,8 @@
 
 A website about movies, written in Romanian. It has a page for each genre (action, comedy, drama, sci-fi), a page on the history of cinema, one on well-known actors, and a page of film trivia.
 
+![Home page](docs/screenshots/home.jpg)
+
 It was one of my first web projects (2023), built with plain HTML, CSS and JavaScript and a small PHP backend.
 
 ## Features
